@@ -1,30 +1,90 @@
-# 4u – Response Layer 7 (iki1uc)
+README.md – CLR (iki1uc)
+CLR – Core Layer Response ist ein unverfälschbares Zeichen‑Modul im iki1uc‑System.
+Die Zeichen‑Konstellation C / L / R ist so klar strukturiert, dass sie nicht zweckentfremdet werden kann.
 
-4u ist die 7. Response-Ebene im iki1uc-System.
-Sie ersetzt die alte RESPO-Achse durch ein neues, systemisches Modell:
+CLR bildet die Grundachse für:
 
-OK / NOK / FLOW / BREAK / ECHO / VOID / ROOT
+Core (C)
 
-4u verbindet:
-- PX-TRIO (PX3 / PX6 / PX9)
-- PX12 / PX4 (Fusion + Achse)
-- SYS / SYS-x (System + Kreuzung)
-- 2me (Mirror-Return)
-- TEM (Zeit)
-- UI-SCANNER (Interface)
+Layer (L)
 
------------------------------------------
-# FUNKTION
+Response (R)
 
-respo.OK     → Zustimmung  
-respo.NOK    → Ablehnung  
-respo.FLOW   → System fließt  
-respo.BREAK  → System bricht  
-respo.ECHO   → Spiegelung  
-respo.VOID   → Neutral  
-respo.ROOT   → Rückkehr
+und dient als Transportmodul für Wissen, das über Gewichtung und Layer‑Schichten weitergegeben wird.
 
------------------------------------------
-# STATUS
+Zeichen‑Konstellation (CLR‑3)
+Die drei Zeichen sind rein funktional:
 
-4u ist aktiv, eigenständig und vollständig iki1uc.
+C – Core  
+Ursprung, Kern, Ausgangspunkt
+
+L – Layer  
+Schicht, Verarbeitung, Gewichtung
+
+R – Response  
+Ausgabe, Rückmeldung, Systemantwort
+
+Diese Konstellation ist nicht zweckentfremdbar, da sie keine alternative Bedeutung trägt.
+
+Modul‑Schwerpunkt: Geo + Gewichtung + Wissenstransport
+CLR arbeitet als Geo‑Modul, das Wissen über Schichten transportiert:
+
+Core → Ursprung
+
+Layer → Gewichtung
+
+Response → Ausgabe
+
+Damit bildet CLR eine dreistufige Transportachse, die in MPI und 4u eingebettet werden kann.
+
+Verbindung zu MPI
+MPI liefert:
+
+Temperatur
+
+Druck
+
+Soll‑Ist
+
+Score
+
+Wette
+
+MPI‑State
+
+CLR nimmt diese Werte auf und transportiert sie über:
+
+C → L → R
+
+Verbindung zu 4u
+4u liefert:
+
+OK
+
+NOK
+
+FLOW
+
+BREAK
+
+ECHO
+
+VOID
+
+ROOT
+
+CLR transportiert diese Antworten systemisch weiter.
+
+Dateien
+index.html – Einstiegspunkt
+
+ID.html – Identitätsmapping
+
+README.md – Dokumentation
+
+Status
+CLR ist aktiv, eigenständig und vollständig iki1uc.
+
+License
+MIT — free to use and modify.
+Author credit © iki1uc wieimmer muss erhalten bleiben.
