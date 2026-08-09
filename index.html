@@ -1,31 +1,36 @@
 <!DOCTYPE html>
-<html lang="de">
+<html>
 <head>
 <meta charset="UTF-8">
-<title>4u – Response Layer</title>
-
+<title>CLR – Core Layer Response</title>
 <style>
-body{background:#000;color:#0f0;font-family:monospace;padding:20px;}
-pre{background:#111;padding:20px;border:1px solid #333;}
-button{background:#111;color:#0f0;border:1px solid #333;padding:8px 16px;}
+  body { background:#111; color:#0ff; font-family:monospace; }
+  .section { margin:20px; padding:20px; border:1px solid #0ff; }
+  .title { font-size:22px; margin-bottom:10px; }
 </style>
 </head>
 
 <body>
 
-<h1>4u – Response Layer</h1>
+<div class="section">
+  <div class="title">CLR – Core Layer Response</div>
+  <p>Ein unverfälschbares Zeichen‑Modul im iki1uc‑System.</p>
+</div>
 
-<button onclick="show()">RESPO</button>
+<div class="section">
+  <div class="title">Core (C)</div>
+  <p>Ursprung des Moduls. Startpunkt für Wissenstransport.</p>
+</div>
 
-<pre id="out">Bereit...</pre>
+<div class="section">
+  <div class="title">Layer (L)</div>
+  <p>Gewichtung, Verarbeitung, Geo‑Modul‑Schicht.</p>
+</div>
 
-<script type="module">
-import { respo } from "./respo.js";
-
-function show(){
-  out.textContent = JSON.stringify(respo, null, 2);
-}
-</script>
+<div class="section">
+  <div class="title">Response (R)</div>
+  <p>Systemische Ausgabe, Rückmeldung, 4u‑Anbindung.</p>
+</div>
 
 </body>
 </html>
